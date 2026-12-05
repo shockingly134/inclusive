@@ -1,0 +1,23 @@
+1
+00:00:00,450 --> 00:00:02,300
+We tested privacy failures,
+
+2
+00:00:02,450 --> 00:00:04,800
+unsupported quotes and missing evidence.
+
+3
+00:00:05,070 --> 00:00:07,170
+All 67 tests passed.
+
+4
+00:00:09,300 --> 00:00:11,800
+Ah Ma, come. Everyone's here!
+
+5
+00:00:14,700 --> 00:00:17,200
+Join us in creating memories for everyone!
+
+6
+00:00:17,300 --> 00:00:19,800
+InclusiWE!

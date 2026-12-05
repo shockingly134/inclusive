@@ -1,0 +1,12 @@
+{
+  "fps": 30,
+  "seams": [],
+  "shot": "A single continuous shot. The four source panels remain the same objects through their turn, assembly and docking move.",
+  "phases": [
+    { "start": 0, "end": 1.65, "route": "animated sequences", "subject": "four illustrated panels lifting from the original page" },
+    { "start": 1.65, "end": 4.45, "route": "animated sequences", "subject": "the same four panels turn into the actual logo quadrants and close together" },
+    { "start": 4.45, "end": 6.2, "route": "camera with intent", "subject": "the assembled mark docks into the shipped lockup" },
+    { "start": 6.2, "end": 7.3, "route": "staged reveals", "subject": "the original rule and tagline" },
+    { "start": 7.3, "end": 10, "route": "reading hold", "subject": "finished identity, intentionally still" }
+  ]
+}

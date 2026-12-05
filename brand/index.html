@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InclusiWE logo</title>
+<link rel="icon" href="logo/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;800&family=Atkinson+Hyperlegible+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  *{box-sizing:border-box}
+  html{background:var(--iw-paper);color:var(--iw-ink);font:400 16px/1.5 var(--iw-font-brand);-webkit-font-smoothing:antialiased}
+  body{margin:0}
+  main{max-width:1120px;margin:0 auto;padding:40px 32px 96px}
+  header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:40px}
+  header h1{margin:0;font-size:16px;font-weight:500}
+  header span,.meta{font:400 13px/1.5 "Atkinson Hyperlegible Mono",ui-monospace,monospace;color:#4D6A60}
+  section{padding:48px 0;border-top:1px solid rgba(11,66,51,.10)}
+  h2{margin:0 0 24px;font-size:16px;font-weight:500}
+  .hero{padding:72px 0 64px;border:0}
+  .hero img{display:block;width:100%;height:auto}
+  .panel{border-radius:16px;padding:48px}
+  .panel.dark{background:var(--iw-ink)}
+  .panel img{display:block;width:100%;height:auto}
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .tile{border:1px solid rgba(11,66,51,.10);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:24px;justify-content:space-between;min-height:248px}
+  .tile.dark{background:var(--iw-ink);border-color:transparent;color:var(--iw-paper)}
+  .tile.dark .meta{color:#9DB9AE}
+  .tile .art{flex:1;display:flex;align-items:center;justify-content:center}
+  .tile .art img{max-width:100%;height:auto}
+  a.meta{text-decoration:underline;text-decoration-color:rgba(77,106,96,.35);text-underline-offset:3px}
+  a.meta:hover{color:var(--iw-ink);text-decoration-color:currentColor}
+  .tile.dark a.meta:hover{color:var(--iw-paper)}
+  a.meta:focus-visible{outline:2px solid var(--iw-teal);outline-offset:3px;border-radius:2px}
+  .sizes{display:flex;align-items:end;gap:24px}
+  .construction svg{display:block;width:100%;height:auto}
+  .swatches{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+  .sw{display:flex;flex-direction:column;gap:4px}
+  .sw i{display:block;height:96px;border-radius:12px;margin-bottom:8px}
+  .sw b{font-weight:500}
+  .legend{margin:24px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .legend li{counter-increment:n;display:flex;gap:12px;color:#3E5A50}
+  .legend li::before{content:counter(n);flex:none;width:22px;height:22px;border-radius:11px;background:var(--iw-ink);color:var(--iw-paper);font-size:13px;font-weight:500;display:grid;place-items:center;margin-top:1px}
+  .type{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end}
+  .type .big{font-size:clamp(72px,12vw,152px);font-weight:800;line-height:.8;letter-spacing:0}
+  .type .big .light{font-weight:500;color:var(--iw-ink);margin-left:.12em}
+  .type p{margin:0;max-width:44ch}
+  .rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+  .rules li{border-top:2px solid var(--iw-ink);padding-top:12px}
+  .rules b{display:block;font-weight:500;margin-bottom:4px}
+  @media (max-width:860px){
+    main{padding:24px 20px 64px}
+    .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .type,.rules,.legend{grid-template-columns:1fr;gap:24px}
+    .legend{gap:12px}
+    .panel{padding:28px}
+  }
+  @media (max-width:520px){
+    .grid{grid-template-columns:1fr}
+    .swatches{grid-template-columns:1fr;gap:12px}
+    .sw{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:16px}
+    .sw i{height:48px;margin:0}
+    .hero{padding:40px 0}
+    .construction .mk{transform-box:fill-box;transform-origin:center;transform:scale(2.2)}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>InclusiWE logo</h1><span>v2 · December 2026</span></header>
+
+  <section class="hero"><img src="logo/inclusiwe-lockup.svg" alt="InclusiWE, Everyone deserves memories"></section>
+
+  <section>
+    <h2>On dark</h2>
+    <div class="panel dark"><img src="logo/inclusiwe-lockup-dark.svg" alt="InclusiWE logo on dark green"></div>
+  </section>
+
+  <section class="construction">
+    <h2>How it lines up</h2>
+    <svg viewBox="-20 -20 1078 364" role="img" aria-label="Construction lines">
+      <image href="logo/inclusiwe-lockup.svg" x="0" y="0" width="989.83" height="300"/>
+      <g stroke="#0B4233" stroke-opacity=".55" stroke-width="1.5" fill="none" stroke-dasharray="4 4">
+        <path d="M-20 70H1022M-20 230H1022M356 -20V309"/>
+      </g>
+      <g font-family="Atkinson Hyperlegible Next, sans-serif" font-size="15" font-weight="500" text-anchor="middle">
+        <g class="mk"><circle cx="1022" cy="70" r="11" fill="#0B4233"/><text x="1022" y="75" fill="#F6F1E5">1</text></g>
+        <g class="mk"><circle cx="1022" cy="230" r="11" fill="#0B4233"/><text x="1022" y="235" fill="#F6F1E5">2</text></g>
+        <g class="mk"><circle cx="773" cy="36" r="11" fill="#0B4233"/><text x="773" y="41" fill="#F6F1E5">4</text></g>
+        <g class="mk"><circle cx="356" cy="309" r="11" fill="#0B4233"/><text x="356" y="314" fill="#F6F1E5">3</text></g>
+      </g>
+    </svg>
+    <ol class="legend">
+      <li>The cap height starts where the inner squares start</li>
+      <li>The tagline sits on the base of the inner squares</li>
+      <li>Name, rule and tagline share one left edge and one width</li>
+      <li>The dot on the i is the mark's saffron square, the width of the stem, level with the top of the l</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Versions</h2>
+    <div class="grid">
+      <div class="tile"><div class="art"><img src="logo/inclusiwe-wordmark.svg" width="260" alt="Wordmark"></div><a class="meta" href="logo/inclusiwe-wordmark.svg" download>inclusiwe-wordmark.svg</a></div>
+      <div class="tile dark"><div class="art"><img src="logo/inclusiwe-wordmark-dark.svg" width="260" alt="Wordmark on dark"></div><a class="meta" href="logo/inclusiwe-wordmark-dark.svg" download>inclusiwe-wordmark-dark.svg</a></div>
+      <div class="tile"><div class="art"><img src="logo/inclusiwe-mark.svg" width="112" alt="Mark"></div><a class="meta" href="logo/inclusiwe-mark.svg" download>inclusiwe-mark.svg</a></div>
+      <div class="tile"><div class="art"><img src="logo/inclusiwe-mark-mono.svg" width="112" alt="One-colour mark"></div><a class="meta" href="logo/inclusiwe-mark-mono.svg" download>inclusiwe-mark-mono.svg</a></div>
+      <div class="tile dark"><div class="art"><img src="logo/inclusiwe-mark-reverse.svg" width="112" alt="Mark on dark"></div><a class="meta" href="logo/inclusiwe-mark-reverse.svg" download>inclusiwe-mark-reverse.svg</a></div>
+      <div class="tile"><div class="art"><div class="sizes"><img src="logo/favicon.svg" width="48" alt="Favicon, 48 pixels"><img src="logo/favicon.svg" width="32" alt="Favicon, 32 pixels"><img src="logo/favicon.svg" width="16" alt="Favicon, 16 pixels"></div></div><a class="meta" href="logo/favicon.svg" download>favicon.svg · 16–48 px</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Colour</h2>
+    <div class="swatches">
+      <div class="sw"><i style="background:#0B4233"></i><b>Ink</b><span class="meta">#0B4233</span></div>
+      <div class="sw"><i style="background:#074C37"></i><b>Forest</b><span class="meta">#074C37</span></div>
+      <div class="sw"><i style="background:#126F76"></i><b>Teal</b><span class="meta">#126F76</span></div>
+      <div class="sw"><i style="background:#DA8C26"></i><b>Saffron</b><span class="meta">#DA8C26</span></div>
+      <div class="sw"><i style="background:#F6F1E5;box-shadow:inset 0 0 0 1px rgba(11,66,51,.12)"></i><b>Paper</b><span class="meta">#F6F1E5</span></div>
+      <div class="sw"><i style="background:#8CCBCD"></i><b>Light teal</b><span class="meta">#8CCBCD · WE and rule on dark</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Type</h2>
+    <div class="type">
+      <div class="big" aria-hidden="true">Aa<span class="light">Aa</span></div>
+      <p>Atkinson Hyperlegible Next, ExtraBold for the name and Medium for the tagline. The Braille Institute drew it for readers with low vision, and the capital I keeps the serif from the first logo. One typeface, so InclusiWE reads as one word.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Use</h2>
+    <ul class="rules">
+      <li><b>Clear space</b>One inner square on every side of the logo.</li>
+      <li><b>Small sizes</b>Drop the tagline below 280 px wide. Use favicon.svg below 48 px. PNG copies for slides and avatars are in logo/png.</li>
+      <li><b>Keep it as drawn</b>The files are outlined, so they need no font. Don't retype the name.</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

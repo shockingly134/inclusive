@@ -1,0 +1,122 @@
+/* ==========================================================================
+   InclusiWE Brand & Colour Token System
+   Civic-humanist, warm low-glare palette calibrated for low vision,
+   photosensitivity, migraine comfort, and colour-vision diversity.
+
+   Every colour below is measured in sRGB Hex + OKLCH and verified against
+   WCAG 2.1 AA/AAA contrast thresholds. See /BRAND_KIT.md for full audit.
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     60% CANVAS & SURFACES — Unified Warm Low-Glare Paper (OKLCH H ~ 84.6°)
+     Avoids pure #FFFFFF glare across large viewport areas.
+     ------------------------------------------------------------------------ */
+  --iw-canvas: #F9F6F0;           /* oklch(0.974 0.009 84.6) — Main page paper canvas */
+  --iw-surface: #FFFEFB;          /* oklch(0.997 0.004 91.4) — Elevated card surface */
+  --iw-surface-alt: #F1ECE2;      /* oklch(0.944 0.014 84.6) — Recessed warm panel / secondary well */
+  --iw-border: #D5CEC0;           /* oklch(0.853 0.021 84.6) — Crisp structural hairline (1.5px) */
+  --iw-border-strong: #857D6E;    /* oklch(0.592 0.024 83.2) — Interactive control borders (3.78:1 on canvas, 4.04:1 on card) */
+
+  /* ------------------------------------------------------------------------
+     30% INK & STRUCTURE — Unified Warm Inkstone Graphite (OKLCH H = 84.6°)
+     Primary ink >= 14.9:1 AAA on all paper tiers; muted ink >= 5.9:1 AA+.
+     ------------------------------------------------------------------------ */
+  --iw-ink: #1A1917;              /* oklch(0.214 0.004 84.6) — Primary ink (16.29:1 canvas, 17.42:1 card) */
+  --iw-ink-secondary: #403E3A;    /* oklch(0.364 0.007 84.6) — Secondary body ink (9.89:1 canvas, 10.58:1 card) */
+  --iw-ink-muted: #5C5953;        /* oklch(0.465 0.010 84.6) — Metadata & timestamps (6.47:1 canvas, 6.92:1 card) */
+  --iw-ink-inverse: #FFFEFB;      /* oklch(0.997 0.004 91.4) — Inverse ink on dark/brand fills */
+
+  /* ------------------------------------------------------------------------
+     10% BRAND ACCENT — Singapore Peranakan Civic Teal (OKLCH H = 206.8°)
+     Distinct from Verified Emerald (46.8° gap) and Cloud Cobalt (56.0° gap).
+     ------------------------------------------------------------------------ */
+  --iw-brand: #0B5D66;            /* oklch(0.438 0.072 206.8) — Primary CTA / active nav (7.02:1 canvas, 7.51:1 card) */
+  --iw-brand-hover: #084A52;      /* oklch(0.375 0.061 207.8) — Pressed / hover CTA (9.22:1 canvas, 9.86:1 card) */
+  --iw-brand-ink: #FFFEFB;        /* oklch(0.997 0.004 91.4) — Text on --iw-brand fill (7.51:1 AAA) */
+  --iw-brand-soft: #E3F2F3;       /* oklch(0.950 0.016 201.7) — Subtle brand highlight well */
+  --iw-brand-border: #76B5BC;     /* oklch(0.733 0.065 204.7) — Brand pill / callout outline */
+
+  /* ------------------------------------------------------------------------
+     SEMANTIC STATUS TOKENS — Always pair hue + icon + label + border style
+     ------------------------------------------------------------------------ */
+
+  /* Verified / Evidence Matches — Civic Emerald (OKLCH H = 160.0°) */
+  --iw-ok: #0E6844;               /* oklch(0.459 0.099 160.0) — Solid fill / icon (6.32:1 canvas, 5.99:1 ok-soft) */
+  --iw-ok-ink: #094E33;           /* oklch(0.376 0.080 160.7) — Badge text on --iw-ok-soft (8.58:1 AAA) */
+  --iw-ok-soft: #E4F4EC;          /* oklch(0.953 0.020 164.6) — Verified badge background */
+  --iw-ok-border: #76BE9F;        /* oklch(0.745 0.086 165.1) — Solid border pairing */
+
+  /* Workable with Tweaks / Caution — Deep Ochre Amber (OKLCH H = 66.0°) */
+  --iw-warn: #8A5200;             /* oklch(0.492 0.110 66.0) — Solid fill / icon (5.92:1 canvas, 5.73:1 warn-soft) */
+  --iw-warn-ink: #6E4100;         /* oklch(0.420 0.093 66.8) — Badge text on --iw-warn-soft (7.79:1 AAA) */
+  --iw-warn-soft: #FBF2DC;        /* oklch(0.962 0.030 88.4) — Caution badge background */
+  --iw-warn-border: #D6AA5B;      /* oklch(0.762 0.110 80.5) — Dashed border pairing */
+
+  /* Blocker / Evidence Flags Barriers — Deep Civic Crimson (OKLCH H = 23.4°) */
+  --iw-danger: #9E1824;           /* oklch(0.452 0.167 23.4) — Solid fill / icon (7.46:1 canvas, 6.89:1 danger-soft) */
+  --iw-danger-ink: #80121C;       /* oklch(0.389 0.143 23.3) — Badge text on --iw-danger-soft (8.90:1 AAA) */
+  --iw-danger-soft: #FCE9EA;      /* oklch(0.949 0.021 13.9) — Flagged badge background */
+  --iw-danger-border: #DF8B92;    /* oklch(0.725 0.103 14.5) — Heavy 2px / left-bar border pairing */
+
+  /* Unknown / Unverified — Neutral Slate (OKLCH H = 251.4°, C = 0.018) */
+  --iw-unknown: #4A525B;          /* oklch(0.435 0.018 251.4) — Solid fill / icon (7.35:1 canvas, 6.86:1 unknown-soft) */
+  --iw-unknown-ink: #3A4149;      /* oklch(0.372 0.017 251.8) — Badge text on --iw-unknown-soft (8.95:1 AAA) */
+  --iw-unknown-soft: #ECEFF1;     /* oklch(0.950 0.004 236.5) — Unverified badge background */
+  --iw-unknown-border: #A5AEB8;   /* oklch(0.747 0.018 250.9) — Dotted border pairing */
+
+  /* ------------------------------------------------------------------------
+     PRIVACY & COMPUTE ROUTING BADGES
+     ------------------------------------------------------------------------ */
+
+  /* On-Device Privacy (Gemini Nano / Local IndexedDB — Botanical Jade, H = 167.2°) */
+  --iw-local: #0B6249;            /* oklch(0.442 0.087 167.2) — Text/icon (6.81:1 canvas, 6.41:1 local-soft) */
+  --iw-local-soft: #E3F3ED;       /* oklch(0.951 0.019 171.5) — On-device pill background */
+  --iw-local-border: #70B8A0;     /* oklch(0.728 0.081 170.7) — On-device pill outline */
+
+  /* Cloud Inference (Sanitized Public Data Only — Civic Cobalt, H = 262.8°) */
+  --iw-cloud: #1D469E;            /* oklch(0.421 0.151 262.8) — Text/icon (8.04:1 canvas, 7.49:1 cloud-soft) */
+  --iw-cloud-soft: #E7EFFC;       /* oklch(0.950 0.020 260.2) — Cloud pill background */
+  --iw-cloud-border: #86A7DF;     /* oklch(0.725 0.090 260.8) — Cloud pill outline */
+
+  /* ------------------------------------------------------------------------
+     FOCUS & INTERACTION
+     ------------------------------------------------------------------------ */
+  --iw-focus: #0B5D66;            /* oklch(0.438 0.072 206.8) — High-visibility 3px keyboard focus ring */
+  --iw-focus-offset: 2px;
+  --iw-tap-min: 48px;
+  --iw-radius-card: 14px;
+  --iw-radius-control: 10px;
+  --iw-radius-pill: 9999px;
+
+  /* ------------------------------------------------------------------------
+     PHOTO BOUNDING-BOX OVERLAY PALETTE
+     Dual-ring system: opaque dark halo + high-luminance vivid stroke (>=7.6:1 AAA).
+     ------------------------------------------------------------------------ */
+  --iw-bbox-halo: #0E1115;        /* oklch(0.176 0.010 255.6) — Outer 2px dark halo over varied photos */
+  --iw-bbox-ok: #34D399;          /* oklch(0.773 0.153 163.2) — Confirmed feature stroke (9.84:1 vs halo) */
+  --iw-bbox-warn: #FBBF24;        /* oklch(0.837 0.164 84.4)  — Caution / verify stroke (11.34:1 vs halo) */
+  --iw-bbox-danger: #FF7A8F;      /* oklch(0.739 0.162 12.1)  — Flagged barrier stroke (7.60:1 vs halo) */
+  --iw-bbox-info: #38BDF8;        /* oklch(0.754 0.139 232.7) — Neutral landmark / route stroke (8.83:1 vs halo) */
+  --iw-bbox-label-bg: #111519;    /* oklch(0.193 0.010 248.4) — Solid high-contrast tag chip background */
+  --iw-bbox-label-fg: #FFFEFB;    /* oklch(0.997 0.004 91.4)  — Tag chip text (18.18:1 AAA vs label-bg) */
+
+  /* ------------------------------------------------------------------------
+     TYPOGRAPHY STACKS
+     ------------------------------------------------------------------------ */
+  --iw-font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --iw-font-serif: var(--font-newsreader), ui-serif, Georgia, serif;
+  --iw-font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* ==========================================================================
+   CALM MODE — Low-Glare Luminance Attenuation
+   Reduces overall viewport luminance for migraine, photophobia, and visual
+   sensory comfort while maintaining >= 14.9:1 primary ink and >= 5.9:1 muted ink.
+   ========================================================================== */
+html.calm-mode {
+  --iw-canvas: #F1ECE2;           /* oklch(0.944 0.014 84.6) — Dimmed warm parchment */
+  --iw-surface: #F8F5EE;          /* oklch(0.971 0.010 87.5) — Low-glare soft paper card */
+  --iw-surface-alt: #E7E0D3;      /* oklch(0.909 0.019 83.1) — Deeper warm stone recess */
+  --iw-border: #C9C0B0;           /* oklch(0.811 0.024 82.1) — Gentle matte separator */
+}

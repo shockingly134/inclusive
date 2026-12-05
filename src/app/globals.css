@@ -1,0 +1,656 @@
+@import "tailwindcss";
+@import "./brand-tokens.css";
+
+:root {
+  /* Legacy token aliases preserved for existing components */
+  --bg-canvas: var(--iw-canvas);
+  --bg-surface: var(--iw-surface);
+  --bg-subtle: var(--iw-surface-alt);
+  --ink-primary: var(--iw-ink);
+  --ink-secondary: var(--iw-ink-secondary);
+  --ink-muted: var(--iw-ink-muted);
+  --border-stone: var(--iw-border);
+  --border-strong: var(--iw-border-strong);
+  --accent-brand: var(--iw-brand);
+  --accent-emerald: var(--iw-ok);
+  --accent-emerald-soft: var(--iw-ok-soft);
+  --accent-amber: var(--iw-warn);
+  --accent-amber-soft: var(--iw-warn-soft);
+  --accent-crimson: var(--iw-danger);
+  --accent-crimson-soft: var(--iw-danger-soft);
+  --accent-slate-blue: var(--iw-cloud);
+  --accent-slate-blue-soft: var(--iw-cloud-soft);
+
+  /* Airy responsive & editorial tokens */
+  --iw-rail-bg: #F6F2EA;
+  --iw-border-soft: #E3DDD1;
+  --iw-editorial-frame: #EFEAE0;
+  --iw-editorial-border: #C9C1B2;
+  --iw-editorial-pill-border: #B8B0A0;
+  --iw-editorial-outline: #8E8677;
+  --iw-scrim: rgba(26, 25, 23, 0.42);
+  --iw-radius-sheet: 24px;
+  --iw-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --iw-safe-top: env(safe-area-inset-top, 0px);
+
+  /* Named motion tokens (one shared curve family across the app) */
+  --iw-ease-out: cubic-bezier(0.32, 0.72, 0, 1);
+  --iw-ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --iw-ease-press: cubic-bezier(0.22, 1, 0.36, 1);
+  --iw-ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --iw-dur-press: 140ms;
+  --iw-dur-tab: 240ms;
+  --iw-dur-pill: 240ms;
+  --iw-dur-sheet-in: 260ms;
+  --iw-dur-sheet-out: 190ms;
+  --iw-dur-backdrop-in: 180ms;
+  --iw-dur-backdrop-out: 150ms;
+}
+
+html.calm-mode {
+  --iw-rail-bg: #ECE6DA;
+  --iw-border-soft: #D6CEBF;
+  --iw-editorial-frame: #E7E0D3;
+  --iw-editorial-border: #BDB4A3;
+  --iw-editorial-pill-border: #ADA493;
+}
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), ui-serif, Georgia, serif;
+  --font-display: var(--font-cormorant), var(--font-newsreader), ui-serif, Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-paper: var(--iw-canvas);
+  --color-card: var(--iw-surface);
+  --color-subtle: var(--iw-surface-alt);
+  --color-ink: var(--iw-ink);
+  --color-ink-muted: var(--iw-ink-secondary);
+  --color-stone-border: var(--iw-border);
+  --color-brand-civic: var(--iw-brand);
+  --color-emerald-civic: var(--iw-ok);
+  --color-amber-civic: var(--iw-warn);
+  --color-crimson-civic: var(--iw-danger);
+}
+
+html {
+  background-color: var(--iw-canvas);
+  color: var(--iw-ink);
+  font-size: 100%;
+  -webkit-font-smoothing: antialiased;
+  text-size-adjust: 100%;
+}
+
+html.large-text {
+  font-size: 118%;
+}
+
+html.calm-mode *,
+html.calm-mode *::before,
+html.calm-mode *::after {
+  animation-duration: 0.001ms !important;
+  animation-delay: 0ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+body {
+  background-color: var(--iw-canvas);
+  color: var(--iw-ink);
+  font-family: var(--iw-font-sans);
+  line-height: 1.5;
+  overscroll-behavior-y: none;
+}
+
+/* Typographic readability polish: stepped heading line-heights + balanced wrap */
+h1 {
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+h2 {
+  line-height: 1.22;
+  text-wrap: balance;
+}
+
+h3 {
+  line-height: 1.28;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* High-contrast keyboard focus ring across all interactive elements */
+:focus-visible {
+  outline: 3px solid var(--iw-focus);
+  outline-offset: var(--iw-focus-offset);
+}
+
+/* ==========================================================================
+   RESPONSIVE APP SHELL GEOMETRY
+   Mobile (<768px): full-bleed native app viewport.
+   Desktop (>=768px): airy left rail + wide breathable stage on warm paper.
+   ========================================================================== */
+
+.app-shell-frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100dvh;
+  background-color: var(--iw-canvas);
+  color: var(--iw-ink);
+}
+
+@media (min-width: 768px) {
+  .app-shell-frame {
+    flex-direction: row;
+  }
+}
+
+.app-fixed-frame {
+  width: 100%;
+}
+
+/* ==========================================================================
+   EDITORIAL TYPOGRAPHY, SURFACES, PILLS, TOUCH RAILS & FAB
+   ========================================================================== */
+
+@layer components {
+  /* Crisp editorial serif display voice */
+  .font-display {
+    font-family: var(--font-cormorant), var(--font-newsreader), ui-serif, Georgia, serif;
+    font-optical-sizing: auto;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+  }
+
+  .font-serif {
+    font-family: var(--font-newsreader), ui-serif, Georgia, serif;
+    font-optical-sizing: auto;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+  }
+
+  /* Minimum 48px comfortable touch target */
+  .civic-tap {
+    min-height: var(--iw-tap-min);
+  }
+
+  /* Pseudo-element hit-area expansion for compact icon buttons (48x48px min) */
+  .app-hit-target {
+    position: relative;
+  }
+
+  .app-hit-target::before {
+    content: "";
+    position: absolute;
+    inset: 50% auto auto 50%;
+    width: max(100%, 48px);
+    height: max(100%, 48px);
+    transform: translate(-50%, -50%);
+  }
+
+  /* Tactile press scale for buttons, chips, pills, and tabs (<= 200px targets) */
+  .app-press {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      transform var(--iw-dur-press) var(--iw-ease-press),
+      background-color var(--iw-dur-press) ease,
+      border-color var(--iw-dur-press) ease,
+      color var(--iw-dur-press) ease;
+  }
+
+  .app-press:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  html.calm-mode .app-press:active:not(:disabled) {
+    transform: none;
+  }
+
+  /* Wide interactive rows & cards (>200px): subtle surface step instead of scale jump */
+  .app-press-surface {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      background-color var(--iw-dur-press) ease,
+      border-color var(--iw-dur-press) ease,
+      box-shadow var(--iw-dur-press) ease;
+  }
+
+  .app-press-surface:active:not(:disabled) {
+    background-color: var(--iw-surface-alt);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .app-press-surface:hover:not(:disabled) {
+      border-color: var(--iw-border);
+      box-shadow:
+        0 0 0 1px rgba(26, 25, 23, 0.04),
+        0 2px 4px rgba(26, 25, 23, 0.05),
+        0 10px 20px -6px rgba(26, 25, 23, 0.08);
+    }
+  }
+
+  /* Fluid sliding active indicator pill in desktop rail & mobile tab bar */
+  .app-pill-glide {
+    transition: transform var(--iw-dur-pill) var(--iw-ease-spring);
+    will-change: transform;
+  }
+
+  /* Airy white cards on warm paper with 3-layer neutral shadow */
+  .civic-card,
+  .app-card {
+    background-color: var(--iw-surface);
+    border: 1px solid var(--iw-border-soft);
+    border-radius: 16px;
+    box-shadow:
+      0 0 0 1px rgba(26, 25, 23, 0.02),
+      0 1px 3px rgba(26, 25, 23, 0.04),
+      0 6px 16px -4px rgba(26, 25, 23, 0.05);
+  }
+
+  .app-card-lg {
+    background-color: var(--iw-surface);
+    border: 1px solid var(--iw-border-soft);
+    border-radius: 24px;
+    box-shadow:
+      0 0 0 1px rgba(26, 25, 23, 0.03),
+      0 2px 6px rgba(26, 25, 23, 0.04),
+      0 12px 24px -6px rgba(26, 25, 23, 0.07);
+  }
+
+  /* Framed editorial linen location card */
+  .editorial-card {
+    background-color: var(--iw-editorial-frame);
+    border: 1.5px solid var(--iw-editorial-border);
+    border-radius: 20px;
+    padding: 0.875rem;
+    box-shadow:
+      0 0 0 1px rgba(26, 25, 23, 0.03),
+      0 2px 4px rgba(26, 25, 23, 0.04),
+      0 10px 22px -6px rgba(26, 25, 23, 0.07);
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      transform var(--iw-dur-press) var(--iw-ease-press),
+      border-color var(--iw-dur-press) ease,
+      box-shadow var(--iw-dur-press) ease;
+  }
+
+  .editorial-card:active {
+    background-color: var(--iw-surface-alt);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .editorial-card:hover {
+      border-color: var(--iw-editorial-outline);
+      box-shadow:
+        0 0 0 1px rgba(26, 25, 23, 0.05),
+        0 3px 6px rgba(26, 25, 23, 0.06),
+        0 14px 26px -6px rgba(26, 25, 23, 0.1);
+    }
+  }
+
+  /* Outlined pill search bar & filter pills */
+  .editorial-pill-input {
+    border-radius: 9999px;
+    border: 1px solid var(--iw-editorial-pill-border);
+    background-color: var(--iw-surface);
+    color: var(--iw-ink);
+    transition:
+      border-color var(--iw-dur-press) ease,
+      background-color var(--iw-dur-press) ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .editorial-pill-input:hover {
+      border-color: var(--iw-editorial-outline);
+    }
+  }
+
+  /* Outlined editorial pill button ("From S$25 · Vet") */
+  .editorial-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.375rem;
+    border-radius: 9999px;
+    border: 1px solid var(--iw-editorial-outline);
+    background-color: transparent;
+    color: var(--iw-brand);
+    padding: 0.5rem 1.125rem;
+    line-height: 1.4;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      transform var(--iw-dur-press) var(--iw-ease-press),
+      background-color var(--iw-dur-press) ease,
+      border-color var(--iw-dur-press) ease;
+  }
+
+  .editorial-outline-btn:active:not(:disabled) {
+    transform: scale(0.97);
+    background-color: var(--iw-surface);
+  }
+
+  html.calm-mode .editorial-outline-btn:active:not(:disabled) {
+    transform: none;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .editorial-outline-btn:hover:not(:disabled) {
+      background-color: var(--iw-surface);
+      border-color: var(--iw-brand);
+    }
+  }
+
+  /* Floating deep Peranakan Teal [ List | Map ] segmented toggle pill */
+  .floating-mode-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    border-radius: 9999px;
+    background-color: var(--iw-brand);
+    color: var(--iw-brand-ink);
+    padding: 0.25rem;
+    box-shadow:
+      0 0 0 1px rgba(11, 93, 102, 0.16),
+      0 3px 8px rgba(26, 25, 23, 0.14),
+      0 12px 26px -4px rgba(26, 25, 23, 0.16);
+  }
+
+  /* Floating Peranakan Teal primary "+" action button */
+  .app-fab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 56px;
+    min-height: 56px;
+    border-radius: 18px;
+    background-color: var(--iw-brand);
+    color: var(--iw-brand-ink);
+    box-shadow:
+      0 0 0 1px rgba(11, 93, 102, 0.14),
+      0 3px 8px rgba(26, 25, 23, 0.12),
+      0 12px 24px -4px rgba(11, 93, 102, 0.24);
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      transform var(--iw-dur-press) var(--iw-ease-press),
+      background-color var(--iw-dur-press) ease,
+      box-shadow var(--iw-dur-press) ease;
+  }
+
+  .app-fab:active:not(:disabled) {
+    transform: scale(0.95);
+  }
+
+  html.calm-mode .app-fab:active:not(:disabled) {
+    transform: none;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .app-fab:hover:not(:disabled) {
+      background-color: var(--iw-brand-hover);
+      box-shadow:
+        0 0 0 1px rgba(11, 93, 102, 0.18),
+        0 4px 10px rgba(26, 25, 23, 0.14),
+        0 14px 28px -4px rgba(11, 93, 102, 0.28);
+    }
+  }
+
+  /* Horizontal touch-scroll pill / card rail with snap & hidden scrollbar */
+  .touch-rail {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .touch-rail::-webkit-scrollbar {
+    display: none;
+  }
+
+  .touch-rail-item {
+    flex-shrink: 0;
+    scroll-snap-align: start;
+  }
+}
+
+/* Safe-area bottom padding utilities */
+.pb-safe {
+  padding-bottom: max(0.75rem, var(--iw-safe-bottom));
+}
+
+.app-nav-clearance {
+  padding-bottom: calc(6rem + var(--iw-safe-bottom));
+}
+
+@media (min-width: 768px) {
+  .app-nav-clearance {
+    padding-bottom: 3rem;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   MOTION KEYFRAMES (Directional Tabs, Spring Sheets & Stagger Lists)
+   ========================================================================== */
+
+@keyframes sheetSpringIn {
+  from {
+    opacity: 0.94;
+    transform: translate3d(0, 100%, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes sheetDown {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    opacity: 0.9;
+    transform: translate3d(0, 100%, 0);
+  }
+}
+
+@keyframes modalSpringIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes modalOut {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.97);
+  }
+}
+
+@keyframes backdropFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes backdropFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes tabSlideLeft {
+  from {
+    opacity: 0;
+    transform: translate3d(14px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes tabSlideRight {
+  from {
+    opacity: 0;
+    transform: translate3d(-14px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes tabFadeSlide {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes staggerIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.app-sheet-enter {
+  animation: sheetSpringIn var(--iw-dur-sheet-in) var(--iw-ease-spring) both;
+}
+
+.app-sheet-exit {
+  animation: sheetDown var(--iw-dur-sheet-out) var(--iw-ease-out) both;
+}
+
+@media (min-width: 768px) {
+  .app-sheet-enter {
+    animation: modalSpringIn var(--iw-dur-sheet-in) var(--iw-ease-spring) both;
+  }
+
+  .app-sheet-exit {
+    animation: modalOut 170ms var(--iw-ease-out) both;
+  }
+}
+
+.app-backdrop-enter {
+  animation: backdropFadeIn var(--iw-dur-backdrop-in) var(--iw-ease-out) both;
+}
+
+.app-backdrop-exit {
+  animation: backdropFadeOut var(--iw-dur-backdrop-out) var(--iw-ease-out) both;
+}
+
+.app-tab-slide-left {
+  animation: tabSlideLeft var(--iw-dur-tab) var(--iw-ease-spring) both;
+}
+
+.app-tab-slide-right {
+  animation: tabSlideRight var(--iw-dur-tab) var(--iw-ease-spring) both;
+}
+
+.app-tab-panel {
+  animation: tabFadeSlide var(--iw-dur-tab) var(--iw-ease-spring) both;
+}
+
+/* Subtle list card micro-choreography (30ms stagger, capped at 5 items) */
+.stagger-list > * {
+  animation: staggerIn 220ms var(--iw-ease-spring) both;
+}
+
+.stagger-list > *:nth-child(1) {
+  animation-delay: 0ms;
+}
+
+.stagger-list > *:nth-child(2) {
+  animation-delay: 30ms;
+}
+
+.stagger-list > *:nth-child(3) {
+  animation-delay: 60ms;
+}
+
+.stagger-list > *:nth-child(4) {
+  animation-delay: 90ms;
+}
+
+.stagger-list > *:nth-child(n + 5) {
+  animation-delay: 120ms;
+}
+
+html.calm-mode .stagger-list > *,
+html.calm-mode .app-tab-slide-left,
+html.calm-mode .app-tab-slide-right,
+html.calm-mode .app-tab-panel {
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-press:active:not(:disabled),
+  .app-fab:active:not(:disabled),
+  .editorial-outline-btn:active:not(:disabled) {
+    transform: none;
+  }
+
+  .app-pill-glide {
+    transition: none !important;
+  }
+
+  .app-sheet-enter {
+    animation: backdropFadeIn 140ms ease both;
+  }
+
+  .app-sheet-exit {
+    animation: backdropFadeOut 110ms ease both;
+  }
+
+  .app-tab-slide-left,
+  .app-tab-slide-right,
+  .app-tab-panel {
+    animation: backdropFadeIn 130ms ease both;
+  }
+
+  .stagger-list > * {
+    animation: none !important;
+  }
+}

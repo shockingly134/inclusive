@@ -1,0 +1,22 @@
+[
+  {
+    "id": "proof",
+    "text": "We tested privacy failures, unsupported quotes and missing evidence. All sixty-seven tests passed.",
+    "voice": "af_heart",
+    "speed": 0.9
+  },
+  {
+    "id": "grandchild",
+    "text": "Ah Ma, come. Everyone's here!",
+    "voice": "af_sky",
+    "speed": 0.92,
+    "asr": "Amah come, everyone's here."
+  },
+  {
+    "id": "closing",
+    "text": "Join us in creating memories for everyone! Inclusive We!",
+    "voice": "af_heart",
+    "speed": 0.88,
+    "asr": "Join us in creating memories for everyone! Inclusive we!"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "passed": 67,
+  "total": 67,
+  "cases": [
+    {
+      "title": "Private notes",
+      "status": "BLOCKED",
+      "sub": "Cloud response discarded",
+      "file": "model-router.test.ts"
+    },
+    {
+      "title": "Source quotes",
+      "status": "REJECTED",
+      "sub": "Quote absent from source",
+      "file": "evidence-gate.test.ts"
+    },
+    {
+      "title": "Local checks",
+      "status": "67 PASSED",
+      "sub": "Privacy, evidence and scoring",
+      "file": "npm test"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+1
+00:00:00,340 --> 00:00:01,574
+We use hybrid inference.
+
+2
+00:00:02,074 --> 00:00:06,126
+Gemini Nano handles private notes and family summaries, on device.
+
+3
+00:00:06,568 --> 00:00:12,272
+Gemini 2.5 Flash researches venue text, photos and video in the cloud,
+
+4
+00:00:12,632 --> 00:00:15,867
+using practical requirements stripped of names and notes.
+
+5
+00:00:16,232 --> 00:00:19,059
+Our server checks evidence and calculates rankings.
+
+6
+00:00:19,526 --> 00:00:23,072
+Private model calls stop if local inference can't be verified.
+
+7
+00:00:24,308 --> 00:00:27,446
+Choose who's joining, set the journey, and vet one place.
+
+8
+00:00:27,762 --> 00:00:31,989
+Here, we're checking step-free entry, quieter surroundings and rest stops.
+
+9
+00:00:32,310 --> 00:00:36,478
+Medical diet details still need a direct conversation with the venue.
+
+10
+00:00:37,943 --> 00:00:40,207
+Google Places supplies venue details;
+
+11
+00:00:40,703 --> 00:00:42,967
+Routes supplies the MRT approach.
+
+12
+00:00:43,312 --> 00:00:47,461
+Gemini extracts observations from reviews, photos and video.
+
+13
+00:00:47,752 --> 00:00:51,697
+Our server checks text quotes against their sources and validates media
+
+14
+00:00:51,697 --> 00:00:52,562
+references.
+
+15
+00:00:53,009 --> 00:00:57,100
+Open an observation to see its photo region or video timestamp.
+
+16
+00:00:57,619 --> 00:00:58,951
+Unknowns stay visible.
+
+17
+00:01:00,032 --> 00:01:04,064
+Behind each result, our matrix matches evidence to the group's needs.
+
+18
+00:01:04,434 --> 00:01:08,932
+The score combines venue fit, the journey, budget and evidence confidence.
+
+19
+00:01:09,423 --> 00:01:11,240
+Essential needs carry more weight.
+
+20
+00:01:11,498 --> 00:01:14,111
+A critical barrier sharply reduces the score;
+
+21
+00:01:14,646 --> 00:01:16,366
+older evidence carries less weight.
+
+22
+00:01:17,555 --> 00:01:22,472
+The app suggests changes to arrival method or visit time when they improve the
+
+23
+00:01:22,472 --> 00:01:23,608
+calculated score.
+
+24
+00:01:23,924 --> 00:01:27,179
+Apply a change, and it recalculates using the evidence.
+
+25
+00:01:27,597 --> 00:01:30,211
+We can see what helped, and what still needs checking.
+
+26
+00:01:35,077 --> 00:01:36,777
+If this place still doesn't work,
+
+27
+00:01:37,040 --> 00:01:40,256
+Find and Rank compares alternatives using the same rules.
+
+28
+00:01:40,654 --> 00:01:45,775
+Each result explains its score, so we can choose, keeping everyone's needs in view.
+
+29
+00:01:47,709 --> 00:01:52,907
+After a visit, people can share specific checks, text, voice, photos or video.
+
+30
+00:01:53,223 --> 00:01:56,167
+Their dated observations join the community cache,
+
+31
+00:01:56,585 --> 00:01:58,946
+so the next family can use what they learned.
+
+32
+00:02:00,450 --> 00:02:02,300
+We tested privacy failures,
+
+33
+00:02:02,450 --> 00:02:04,800
+unsupported quotes and missing evidence.
+
+34
+00:02:05,070 --> 00:02:07,170
+All 67 tests passed.
+
+35
+00:02:09,300 --> 00:02:11,800
+Ah Ma, come. Everyone's here!
+
+36
+00:02:14,700 --> 00:02:17,200
+Join us in creating memories for everyone!
+
+37
+00:02:17,300 --> 00:02:19,800
+InclusiWE!

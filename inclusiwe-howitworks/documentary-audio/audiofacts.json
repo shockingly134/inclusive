@@ -1,0 +1,22 @@
+{
+  "duration": 140,
+  "firstSectionSource": "inclusiwe-howitworks/out/video.mp4",
+  "sourceTrim": [
+    0,
+    123.5
+  ],
+  "sourcePlaybackRate": 1.0291666666666666,
+  "firstSectionDuration": 120,
+  "endingSource": "inclusiwe-ending/inclusiwe-ending.mp4 (mastered audio from the same mix.wav)",
+  "endingStart": 120,
+  "endingDuration": 20,
+  "sampleRate": 48000,
+  "channels": 2,
+  "format": "PCM 24-bit WAV",
+  "limiterLinearCeiling": 0.83,
+  "captionCount": 37,
+  "note": "Used the existing final ending audio master rather than the quiet raw mix, preserving matched loudness.",
+  "measuredIntegratedLUFS": -14.1,
+  "measuredTruePeakDbFS": -1.5,
+  "measuredLoudnessRangeLU": 3.3
+}

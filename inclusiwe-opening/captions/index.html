@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>InclusiWE: the invitations (captions)</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Patrick Hand"; src: url(fonts/patrickhand_PatrickHand-Regular.ttf); font-display: block; }
+      body { margin: 0; background: #000; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+      #film { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; }
+      .cap { position: absolute; left: 0; right: 0; bottom: 34px; height: 104px; display: flex; justify-content: center; align-items: center; }
+      .patch { position: relative; padding: 0 56px; height: 92px; display: flex; align-items: center; }
+      .patch svg { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(0 0 1px rgba(45,50,99,0.12)); }
+      .patch path { fill: #f3eee2; }
+      .patch p { position: relative; margin: 0; font: 400 54px/1 "Patrick Hand", sans-serif; color: #2d3263; white-space: nowrap; }
+      .w { display: inline-block; transform: translateY(var(--y)) rotate(var(--r)); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-width="1920" data-height="1080" data-duration="30">
+      <video id="film" src="film.mp4" data-start="0" data-duration="30" data-track-index="0" muted playsinline></video>
+      <div id="cap-0" class="clip cap" data-start="0.3" data-duration="2.697" data-track-index="2">
+        <div class="patch"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M102.40 50.00L99.89 56.13L99.51 62.15L97.54 67.46L93.31 71.16L95.17 77.55L95.41 83.21L93.35 87.10L93.14 92.58L87.74 92.83L81.66 91.91L77.14 94.67L50.00 94.18L22.21 95.74L13.85 97.86L11.84 93.31L9.66 89.82L7.90 86.03L8.95 80.02L4.65 77.65L1.04 73.93L1.15 67.94L-1.25 62.57L0.99 56.02L4.40 50.00L2.12 44.12L2.45 38.33L1.69 32.25L-0.82 25.16L3.32 21.54L6.47 18.16L8.06 14.11L12.42 12.91L12.85 7.83L14.53 3.05L21.72 3.45L50.00 2.18L77.63 4.53L80.97 9.00L86.73 8.31L90.37 10.14L93.19 13.04L97.89 14.97L96.50 21.65L95.17 27.93L97.00 32.74L95.80 38.76L98.76 44.01L102.40 50.00Z"/></svg>
+          <p><span class="w" style="--r:1.60deg;--y:1.6px">Saturday</span> <span class="w" style="--r:-1.98deg;--y:0.6px">lunch?</span> <span class="w" style="--r:1.50deg;--y:2.4px">Everyone</span> <span class="w" style="--r:0.65deg;--y:2.2px">coming?</span></p></div>
+      </div>
+      <div id="cap-1" class="clip cap" data-start="3.3" data-duration="2.206" data-track-index="2">
+        <div class="patch"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M100.12 50.00L99.34 56.06L98.18 61.82L94.17 66.22L96.17 72.56L97.36 78.88L95.22 83.08L95.30 88.77L90.77 90.25L85.07 89.80L82.81 93.44L76.89 94.26L50.00 96.06L20.11 99.20L15.71 95.40L12.98 92.02L10.15 89.34L10.46 83.84L6.21 82.03L1.83 79.37L1.98 73.47L-0.20 68.44L1.24 61.96L4.71 55.56L2.12 50.00L1.58 44.05L1.13 38.01L-1.69 31.02L2.03 26.56L5.51 22.87L6.28 18.02L10.01 15.78L10.06 10.57L10.18 4.81L15.69 4.58L21.48 3.05L50.00 4.06L75.53 7.98L82.83 6.53L87.87 7.02L90.86 9.67L95.75 10.85L95.15 16.98L93.68 23.37L96.11 27.47L95.65 33.23L98.30 38.15L102.48 43.55L100.12 50.00Z"/></svg>
+          <p><span class="w" style="--r:0.67deg;--y:-2.2px">There</span> <span class="w" style="--r:-2.30deg;--y:1.1px">are</span> <span class="w" style="--r:-0.70deg;--y:1.8px">steps,</span> <span class="w" style="--r:1.22deg;--y:0.4px">Ah</span> <span class="w" style="--r:-2.31deg;--y:-2.2px">Ma.</span></p></div>
+      </div>
+      <div id="cap-2" class="clip cap" data-start="5.7" data-duration="2.634" data-track-index="2">
+        <div class="patch"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M98.94 50.00L98.54 55.96L94.87 61.01L96.86 67.21L98.96 73.93L96.77 78.52L96.89 84.30L93.18 86.95L87.59 87.11L86.51 91.43L82.92 93.59L77.72 95.62L50.00 99.60L21.60 96.74L17.16 93.48L13.05 91.94L12.35 87.16L8.13 85.84L3.03 84.36L3.04 78.63L1.15 73.87L1.77 67.72L5.16 61.00L2.38 55.85L0.94 50.00L0.77 43.95L-2.18 37.20L1.01 32.01L4.83 27.93L4.92 22.52L7.95 19.24L7.90 13.97L6.88 7.43L11.62 6.44L15.80 4.72L22.30 4.41L50.00 7.60L77.02 5.53L84.28 4.61L87.94 6.94L93.07 7.49L93.41 12.85L91.96 19.30L94.89 22.63L95.28 27.87L97.62 32.51L102.21 37.19L100.14 43.84L98.94 50.00Z"/></svg>
+          <p><span class="w" style="--r:-1.70deg;--y:1.2px">Go</span> <span class="w" style="--r:1.62deg;--y:-2.2px">on.</span> <span class="w" style="--r:0.73deg;--y:-1.9px">Send</span> <span class="w" style="--r:1.01deg;--y:0.3px">me</span> <span class="w" style="--r:2.03deg;--y:0.7px">pictures.</span></p></div>
+      </div>
+      <div id="cap-3" class="clip cap" data-start="9.3" data-duration="1.800" data-track-index="2">
+        <div class="patch"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M98.60 50.00L95.44 55.58L97.30 61.61L100.24 68.45L98.06 73.49L98.02 79.28L95.10 82.99L89.58 83.87L89.20 88.70L87.13 92.14L83.58 94.46L79.82 99.08L50.00 97.30L23.15 94.19L16.95 93.76L14.80 89.95L10.47 89.02L4.71 88.76L4.38 83.37L2.79 78.78L2.60 73.16L5.74 66.26L2.90 61.55L0.55 56.07L0.60 50.00L-2.33 43.57L0.25 37.79L4.38 33.25L3.93 27.49L6.17 23.27L6.17 17.94L4.30 10.89L8.49 9.02L12.24 7.15L16.46 5.59L24.40 7.87L50.00 5.30L78.57 2.98L84.07 4.89L89.69 4.95L91.18 9.35L89.99 15.77L93.32 18.31L94.64 22.78L96.73 27.16L101.59 31.05L99.96 37.74L98.31 44.07L98.60 50.00Z"/></svg>
+          <p><span class="w" style="--r:1.25deg;--y:-0.2px">Will</span> <span class="w" style="--r:2.30deg;--y:2.3px">it</span> <span class="w" style="--r:0.62deg;--y:-0.3px">be</span> <span class="w" style="--r:-1.56deg;--y:0.1px">loud?</span></p></div>
+      </div>
+      <div id="cap-4" class="clip cap" data-start="13.1" data-duration="2.550" data-track-index="2">
+        <div class="patch"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M95.85 50.00L97.51 55.84L101.18 62.56L99.12 68.04L98.76 73.83L96.61 78.42L91.21 80.14L91.24 85.30L90.43 89.91L87.52 92.58L85.99 97.64L78.59 97.06L50.00 94.19L22.80 94.77L18.18 92.13L13.39 91.55L6.97 92.48L6.08 87.59L4.75 83.10L3.76 78.19L6.48 71.27L3.68 67.02L0.44 62.16L0.60 56.07L-2.15 50.00L-0.25 43.83L4.13 38.74L3.27 32.84L4.63 27.83L4.77 22.42L2.27 15.09L5.96 12.31L9.72 10.24L12.63 7.58L18.86 8.78L23.17 5.84L50.00 2.19L78.22 3.55L85.30 3.26L88.28 6.56L87.68 12.80L91.37 14.60L93.69 18.05L95.61 22.19L100.61 25.27L99.53 31.81L97.49 38.35L98.37 44.06L95.85 50.00Z"/></svg>
+          <p><span class="w" style="--r:-0.64deg;--y:-1.8px">Has</span> <span class="w" style="--r:-0.58deg;--y:1.2px">anyone</span> <span class="w" style="--r:-0.62deg;--y:-1.8px">checked</span> <span class="w" style="--r:1.81deg;--y:0.9px">what</span> <span class="w" style="--r:1.60deg;--y:-0.9px">I</span> <span class="w" style="--r:-0.17deg;--y:2.5px">can</span> <span class="w" style="--r:1.60deg;--y:1.3px">eat?</span></p></div>
+      </div>
+      <div id="cap-5" class="clip cap" data-start="15.7" data-duration="1.800" data-track-index="2">
+        <div class="patch"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M97.53 50.00L101.79 56.36L99.97 62.26L99.18 68.06L97.76 73.34L92.57 75.96L92.81 81.31L93.14 86.92L90.54 90.02L89.95 95.34L84.73 95.98L76.42 93.49L50.00 94.96L23.48 93.65L17.22 93.40L9.99 95.41L8.24 91.22L7.04 86.77L5.30 82.70L7.40 75.98L4.69 72.14L0.64 68.13L0.79 62.07L-1.66 56.35L-0.47 50.00L4.02 44.35L2.91 38.45L3.32 32.86L3.63 27.34L0.72 19.95L3.87 16.26L7.86 13.93L9.83 10.35L15.06 10.35L17.61 7.12L21.01 2.28L50.00 2.96L78.90 2.43L84.34 4.54L84.88 10.42L88.96 11.54L92.32 13.78L94.24 17.64L99.25 19.97L98.83 26.14L96.49 32.93L97.84 38.26L96.10 44.34L97.53 50.00Z"/></svg>
+          <p><span class="w" style="--r:-1.10deg;--y:-2.3px">I&#8217;m</span> <span class="w" style="--r:-0.91deg;--y:1.0px">not</span> <span class="w" style="--r:1.07deg;--y:-0.0px">sure.</span></p></div>
+      </div>
+      <div id="cap-6" class="clip cap" data-start="17.9" data-duration="2.189" data-track-index="2">
+        <div class="patch"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M102.07 50.00L100.60 56.21L99.32 62.10L98.55 67.83L93.72 71.37L94.00 76.83L95.38 83.19L93.01 86.81L92.79 92.24L88.85 94.09L81.82 92.13L76.93 94.33L50.00 94.45L22.93 94.56L14.12 97.50L11.06 94.19L9.73 89.75L7.26 86.58L8.56 80.32L5.96 76.85L1.17 73.86L1.17 67.94L-0.89 62.48L-0.41 56.19L4.07 50.00L2.83 44.21L2.26 38.29L2.70 32.63L-0.41 25.37L2.15 20.83L6.44 18.14L7.72 13.82L12.08 12.57L13.96 9.09L14.70 3.27L21.52 3.12L50.00 2.45L78.34 3.35L81.24 8.64L85.95 9.19L90.44 10.08L92.54 13.59L97.49 15.26L97.81 20.85L95.31 27.86L97.02 32.73L96.17 38.67L97.35 44.18L102.07 50.00Z"/></svg>
+          <p><span class="w" style="--r:-0.12deg;--y:1.2px">Do</span> <span class="w" style="--r:-0.51deg;--y:-0.5px">they</span> <span class="w" style="--r:-0.90deg;--y:1.3px">use</span> <span class="w" style="--r:2.01deg;--y:-2.1px">flashing</span> <span class="w" style="--r:0.09deg;--y:-1.8px">lights?</span></p></div>
+      </div>
+      <div id="cap-7" class="clip cap" data-start="20.5" data-duration="1.800" data-track-index="2">
+        <div class="patch"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M101.00 50.00L99.22 56.05L99.02 62.03L94.69 66.42L94.90 71.94L97.22 78.79L95.08 82.97L94.90 88.43L91.93 91.39L85.37 90.14L82.42 92.93L77.04 94.50L50.00 95.01L20.41 98.71L14.93 96.43L12.97 92.03L9.72 89.76L10.01 84.22L7.49 81.09L2.09 79.22L1.77 73.57L0.16 68.31L-0.05 62.28L4.24 55.62L3.00 50.00L1.45 44.04L1.97 38.22L-1.16 31.21L0.77 25.94L5.37 22.78L6.14 17.92L9.61 15.44L11.22 11.72L10.48 5.14L15.30 4.06L21.62 3.29L50.00 3.01L75.82 7.50L82.05 7.57L87.86 7.03L90.43 10.09L95.30 11.23L96.43 16.04L93.94 23.21L95.91 27.57L96.01 33.10L97.01 38.47L102.01 43.61L101.00 50.00Z"/></svg>
+          <p><span class="w" style="--r:-0.09deg;--y:-0.6px">We</span> <span class="w" style="--r:0.35deg;--y:1.7px">don&#8217;t</span> <span class="w" style="--r:-1.20deg;--y:-0.6px">know.</span></p></div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#cap-0 .w:nth-child(1)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 0.400);
+      tl.fromTo("#cap-0 .w:nth-child(2)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 0.680);
+      tl.fromTo("#cap-0 .w:nth-child(3)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 1.020);
+      tl.fromTo("#cap-0 .w:nth-child(4)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 1.250);
+      tl.fromTo("#cap-1 .w:nth-child(1)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 3.400);
+      tl.fromTo("#cap-1 .w:nth-child(2)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 3.400);
+      tl.fromTo("#cap-1 .w:nth-child(3)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 3.560);
+      tl.fromTo("#cap-1 .w:nth-child(4)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 3.680);
+      tl.fromTo("#cap-1 .w:nth-child(5)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 4.250);
+      tl.fromTo("#cap-2 .w:nth-child(1)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 5.800);
+      tl.fromTo("#cap-2 .w:nth-child(2)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 6.000);
+      tl.fromTo("#cap-2 .w:nth-child(3)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 6.500);
+      tl.fromTo("#cap-2 .w:nth-child(4)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 6.580);
+      tl.fromTo("#cap-2 .w:nth-child(5)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 6.650);
+      tl.fromTo("#cap-3 .w:nth-child(1)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 9.400);
+      tl.fromTo("#cap-3 .w:nth-child(2)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 9.500);
+      tl.fromTo("#cap-3 .w:nth-child(3)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 9.580);
+      tl.fromTo("#cap-3 .w:nth-child(4)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 9.660);
+      tl.fromTo("#cap-4 .w:nth-child(1)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 13.200);
+      tl.fromTo("#cap-4 .w:nth-child(2)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 13.360);
+      tl.fromTo("#cap-4 .w:nth-child(3)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 13.740);
+      tl.fromTo("#cap-4 .w:nth-child(4)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 13.900);
+      tl.fromTo("#cap-4 .w:nth-child(5)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 13.950);
+      tl.fromTo("#cap-4 .w:nth-child(6)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 14.000);
+      tl.fromTo("#cap-4 .w:nth-child(7)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 14.050);
+      tl.fromTo("#cap-5 .w:nth-child(1)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 15.800);
+      tl.fromTo("#cap-5 .w:nth-child(2)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 15.960);
+      tl.fromTo("#cap-5 .w:nth-child(3)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 16.060);
+      tl.fromTo("#cap-6 .w:nth-child(1)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 18.000);
+      tl.fromTo("#cap-6 .w:nth-child(2)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 18.080);
+      tl.fromTo("#cap-6 .w:nth-child(3)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 18.180);
+      tl.fromTo("#cap-6 .w:nth-child(4)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 18.340);
+      tl.fromTo("#cap-6 .w:nth-child(5)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 18.680);
+      tl.fromTo("#cap-7 .w:nth-child(1)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 20.600);
+      tl.fromTo("#cap-7 .w:nth-child(2)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 20.700);
+      tl.fromTo("#cap-7 .w:nth-child(3)", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: 0.14, ease: "power1.out" }, 20.900);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

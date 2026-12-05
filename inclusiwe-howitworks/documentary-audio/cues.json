@@ -1,0 +1,187 @@
+[
+  {
+    "t0": 0.340080971659919,
+    "t1": 1.574089068825911,
+    "text": "We use hybrid inference."
+  },
+  {
+    "t0": 2.0744939271255056,
+    "t1": 6.126315789473684,
+    "text": "Gemini Nano handles private notes and family summaries, on device."
+  },
+  {
+    "t0": 6.568421052631578,
+    "t1": 12.272064777327936,
+    "text": "Gemini 2.5 Flash researches venue text, photos and video in the cloud,"
+  },
+  {
+    "t0": 12.631578947368421,
+    "t1": 15.867206477732791,
+    "text": "using practical requirements stripped of names and notes."
+  },
+  {
+    "t0": 16.23157894736842,
+    "t1": 19.059109311740887,
+    "text": "Our server checks evidence and calculates rankings."
+  },
+  {
+    "t0": 19.525506072874492,
+    "t1": 23.072064777327935,
+    "text": "Private model calls stop if local inference can't be verified."
+  },
+  {
+    "t0": 24.308016194331984,
+    "t1": 27.44647773279352,
+    "text": "Choose who's joining, set the journey, and vet one place."
+  },
+  {
+    "t0": 27.76226720647773,
+    "t1": 31.988987854251008,
+    "text": "Here, we're checking step-free entry, quieter surroundings and rest stops."
+  },
+  {
+    "t0": 32.30963562753036,
+    "t1": 36.47805668016194,
+    "text": "Medical diet details still need a direct conversation with the venue."
+  },
+  {
+    "t0": 37.943319838056674,
+    "t1": 40.207287449392716,
+    "text": "Google Places supplies venue details;"
+  },
+  {
+    "t0": 40.70283400809716,
+    "t1": 42.9668016194332,
+    "text": "Routes supplies the MRT approach."
+  },
+  {
+    "t0": 43.31174089068826,
+    "t1": 47.46072874493927,
+    "text": "Gemini extracts observations from reviews, photos and video."
+  },
+  {
+    "t0": 47.752226720647776,
+    "t1": 51.69716599190283,
+    "text": "Our server checks text quotes against their sources and validates media"
+  },
+  {
+    "t0": 51.69716599190283,
+    "t1": 52.56194331983805,
+    "text": "references."
+  },
+  {
+    "t0": 53.00890688259109,
+    "t1": 57.099595141700405,
+    "text": "Open an observation to see its photo region or video timestamp."
+  },
+  {
+    "t0": 57.61943319838056,
+    "t1": 58.950607287449394,
+    "text": "Unknowns stay visible."
+  },
+  {
+    "t0": 60.03206477732793,
+    "t1": 64.06445344129554,
+    "text": "Behind each result, our matrix matches evidence to the group's needs."
+  },
+  {
+    "t0": 64.43368421052631,
+    "t1": 68.93246963562753,
+    "text": "The score combines venue fit, the journey, budget and evidence confidence."
+  },
+  {
+    "t0": 69.42315789473685,
+    "t1": 71.24016194331983,
+    "text": "Essential needs carry more weight."
+  },
+  {
+    "t0": 71.49765182186235,
+    "t1": 74.11141700404858,
+    "text": "A critical barrier sharply reduces the score;"
+  },
+  {
+    "t0": 74.64582995951417,
+    "t1": 76.36566801619433,
+    "text": "older evidence carries less weight."
+  },
+  {
+    "t0": 77.55497975708502,
+    "t1": 82.47157894736841,
+    "text": "The app suggests changes to arrival method or visit time when they improve the"
+  },
+  {
+    "t0": 82.47157894736841,
+    "t1": 83.60842105263157,
+    "text": "calculated score."
+  },
+  {
+    "t0": 83.92421052631579,
+    "t1": 87.17927125506073,
+    "text": "Apply a change, and it recalculates using the evidence."
+  },
+  {
+    "t0": 87.59708502024291,
+    "t1": 90.21085020242914,
+    "text": "We can see what helped, and what still needs checking."
+  },
+  {
+    "t0": 95.07692307692307,
+    "t1": 96.77732793522266,
+    "text": "If this place still doesn't work,"
+  },
+  {
+    "t0": 97.03967611336033,
+    "t1": 100.25587044534413,
+    "text": "Find and Rank compares alternatives using the same rules."
+  },
+  {
+    "t0": 100.65425101214575,
+    "t1": 105.7748987854251,
+    "text": "Each result explains its score, so we can choose, keeping everyone's needs in view."
+  },
+  {
+    "t0": 107.70850202429149,
+    "t1": 112.90688259109311,
+    "text": "After a visit, people can share specific checks, text, voice, photos or video."
+  },
+  {
+    "t0": 113.22267206477733,
+    "t1": 116.1668016194332,
+    "text": "Their dated observations join the community cache,"
+  },
+  {
+    "t0": 116.58461538461538,
+    "t1": 118.94574898785424,
+    "text": "so the next family can use what they learned."
+  },
+  {
+    "t0": 120.45,
+    "t1": 122.3,
+    "text": "We tested privacy failures,"
+  },
+  {
+    "t0": 122.45,
+    "t1": 124.8,
+    "text": "unsupported quotes and missing evidence."
+  },
+  {
+    "t0": 125.07,
+    "t1": 127.17,
+    "text": "All 67 tests passed."
+  },
+  {
+    "t0": 129.3,
+    "t1": 131.8,
+    "text": "Ah Ma, come. Everyone's here!"
+  },
+  {
+    "t0": 134.7,
+    "t1": 137.2,
+    "text": "Join us in creating memories for everyone!"
+  },
+  {
+    "t0": 137.3,
+    "t1": 139.8,
+    "text": "InclusiWE!"
+  }
+]

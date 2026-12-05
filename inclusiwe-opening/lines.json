@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l01_friend",
+  "text": "Saturday lunch? Everyone coming?",
+  "voice": "af_bella",
+  "speed": 1.0
+ },
+ {
+  "id": "l02_grandchild",
+  "text": "There are steps, Ah Ma.",
+  "voice": "af_sky",
+  "speed": 0.98,
+  "asr": "There are steps, Amah."
+ },
+ {
+  "id": "l03_ahma",
+  "text": "Go on. Send me pictures.",
+  "voice": "bf_emma",
+  "speed": 0.84
+ },
+ {
+  "id": "l04_child",
+  "text": "Will it be loud?",
+  "voice": "am_puck",
+  "speed": 0.95
+ },
+ {
+  "id": "l05_mei",
+  "text": "Has anyone checked what I can eat?",
+  "voice": "bf_lily",
+  "speed": 0.95
+ },
+ {
+  "id": "l06_friend",
+  "text": "I'm not sure.",
+  "voice": "af_bella",
+  "speed": 0.95
+ },
+ {
+  "id": "l07_sara",
+  "text": "Do they use flashing lights?",
+  "voice": "af_sarah",
+  "speed": 0.95
+ },
+ {
+  "id": "l08_friend",
+  "text": "We don't know.",
+  "voice": "af_bella",
+  "speed": 0.92
+ },
+ {
+  "id": "l09_narrator",
+  "text": "Why should making memories mean leaving someone behind?",
+  "voice": "af_heart",
+  "speed": 0.88
+ }
+]

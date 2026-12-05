@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>InclusiWE mark concepts</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600&display=swap">
+<style>
+  body{margin:0;background:#F9F6F0;color:#1A1917;font-family:"Atkinson Hyperlegible Next",system-ui,sans-serif;padding:40px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:1120px}
+  .c{background:#FFFEFB;border:1px solid rgba(26,25,23,.08);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:24px}
+  .row{display:flex;align-items:center;gap:24px}
+  .lab{font-size:15px;color:#5C5953}.lab b{color:#1A1917;font-weight:600;font-size:18px;display:block;margin-bottom:4px}
+  .wm{font-size:40px;font-weight:600;letter-spacing:-.01em;line-height:1}.wm span{color:#0B5D66}
+  .lock{display:flex;align-items:center;gap:16px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="b" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#0B5D66"/>
+    <path d="M17 45C30 45 27 21 44 21" fill="none" stroke="#FFFEFB" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="17" cy="45" r="5" fill="#FFFEFB"/><circle cx="46" cy="20" r="7.5" fill="none" stroke="#FFFEFB" stroke-width="4.5"/></symbol>
+  <symbol id="c" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#0B5D66"/>
+    <circle cx="32" cy="32" r="8.5" fill="#FFFEFB"/>
+    <circle cx="32" cy="13.5" r="4.5" fill="#FFFEFB"/><circle cx="48.5" cy="23" r="3.6" fill="#FFFEFB"/><circle cx="48" cy="42" r="4.6" fill="#FFFEFB"/>
+    <circle cx="32" cy="50.5" r="3.4" fill="#FFFEFB"/><circle cx="16" cy="42" r="4.2" fill="#FFFEFB"/><circle cx="15.5" cy="23" r="4.8" fill="#FFFEFB"/></symbol>
+  <symbol id="d" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#0B5D66"/>
+    <path d="M32 11C22.6 11 15.5 18.1 15.5 27.2C15.5 39.4 32 53 32 53C32 53 48.5 39.4 48.5 27.2C48.5 18.1 41.4 11 32 11Z" fill="#FFFEFB"/>
+    <circle cx="24.5" cy="27.5" r="3.6" fill="#0B5D66"/><circle cx="32" cy="29" r="2.8" fill="#0B5D66"/><circle cx="39.5" cy="26.8" r="3.9" fill="#0B5D66"/></symbol>
+  <symbol id="e" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#0B5D66"/>
+    <path d="M16 31.5V40C16 45 19.5 48 24 48C28.5 48 32 45 32 40V37.5V40C32 45 35.5 48 40 48C44.5 48 48 45 48 40V29.5" fill="none" stroke="#FFFEFB" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="16" cy="20.75" r="5" fill="#FFFEFB"/><circle cx="32" cy="27.75" r="4" fill="#FFFEFB"/><circle cx="48" cy="18.75" r="5" fill="#FFFEFB"/></symbol>
+</svg>
+<div class="grid">
+  <div class="c">
+    <div class="lab"><b>A. Wordmark only</b>No symbol. The route line under WE ends at an arrival dot</div>
+    <div class="row" style="min-height:128px">
+      <svg width="300" height="72" viewBox="0 0 300 72"><text x="0" y="44" font-family="Atkinson Hyperlegible Next" font-weight="600" font-size="48" fill="#1A1917" letter-spacing="-0.5">Inclusi<tspan fill="#0B5D66">WE</tspan></text>
+        <path d="M150 60H226" stroke="#0B5D66" stroke-width="4" stroke-linecap="round"/><circle cx="232" cy="60" r="5" fill="#0B5D66"/></svg>
+    </div>
+    <div class="row"><span style="display:inline-flex;width:32px;height:32px;border-radius:8px;background:#0B5D66;color:#FFFEFB;font-weight:600;font-size:18px;align-items:center;justify-content:center">W</span><span class="lab">App icon falls back to a W tile</span></div>
+  </div>
+  <div class="c">
+    <div class="lab"><b>B. Route</b>One gentle, step-free path from where you start to where you arrive</div>
+    <div class="row"><svg width="128" height="128"><use href="#b"/></svg><svg width="32" height="32"><use href="#b"/></svg><svg width="16" height="16"><use href="#b"/></svg></div>
+    <div class="lock"><svg width="48" height="48"><use href="#b"/></svg><span class="wm">Inclusi<span>WE</span></span></div>
+  </div>
+  <div class="c">
+    <div class="lab"><b>C. Round table</b>Everyone at one table, seen from above. Every seat a different size, every seat taken</div>
+    <div class="row"><svg width="128" height="128"><use href="#c"/></svg><svg width="32" height="32"><use href="#c"/></svg><svg width="16" height="16"><use href="#c"/></svg></div>
+    <div class="lock"><svg width="48" height="48"><use href="#c"/></svg><span class="wm">Inclusi<span>WE</span></span></div>
+  </div>
+  <div class="c">
+    <div class="lab"><b>D. Place pin</b>A map pin holding the whole group. The place is checked for all of them</div>
+    <div class="row"><svg width="128" height="128"><use href="#d"/></svg><svg width="32" height="32"><use href="#d"/></svg><svg width="16" height="16"><use href="#d"/></svg></div>
+    <div class="lock"><svg width="48" height="48"><use href="#d"/></svg><span class="wm">Inclusi<span>WE</span></span></div>
+  </div>
+</div>
+</body></html>

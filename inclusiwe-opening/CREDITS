@@ -1,0 +1,12 @@
+InclusiWE: the invitations (opening, 30 s)
+
+Script: InclusiWE team, docs/video/01-scene-script.md and 02-spoken-script.md
+Picture: drawn in code (crayon compositor adapted from the Lemo-Opuscar crayon-book engine)
+Captions: Whisper (faster-whisper base.en) word timings, composed in HyperFrames
+Voices: Kokoro TTS (Apache-2.0), voices af_bella, af_sky, bf_emma, am_puck, bf_lily, af_sarah, af_heart
+Music and sound: synthesised in mix.py (no samples)
+
+Fonts (SIL Open Font License 1.1):
+  Patrick Hand, by Patrick Wagesreiter
+  Gaegu, by JIKJI SOFT
+Licence texts: fonts/*_OFL.txt

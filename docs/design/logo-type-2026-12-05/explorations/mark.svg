@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="InclusiWE">
+  <defs>
+    <path id="q" d="M0 52A52 52 0 0 1 52 0H143.5V75A35 35 0 0 1 133.25 99.75L99.75 133.25A35 35 0 0 1 75 143.5H0Z"/>
+    <path id="i" d="M70 70H143.5V75A35 35 0 0 1 133.25 99.75L99.75 133.25A35 35 0 0 1 75 143.5H70Z"/>
+  </defs>
+  <use href="#q" fill="#126F76"/>
+  <use href="#i" fill="#0B4233"/>
+  <g transform="translate(300 0) scale(-1 1)"><use href="#q" fill="#074C37"/><use href="#i" fill="#126F76"/></g>
+  <g transform="translate(0 300) scale(1 -1)"><use href="#q" fill="#074C37"/><use href="#i" fill="#DA8C26"/></g>
+  <g transform="translate(300 300) scale(-1 -1)"><use href="#q" fill="#126F76"/><use href="#i" fill="#0B4233"/></g>
+</svg>

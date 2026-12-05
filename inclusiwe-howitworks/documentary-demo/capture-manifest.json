@@ -1,0 +1,38 @@
+{
+  "source": "Actual browser capture of http://localhost:3000",
+  "viewport": {
+    "width": 1600,
+    "height": 1000
+  },
+  "mockedApis": false,
+  "clips": [
+    {
+      "file": "01-planning-vet.mp4",
+      "section": "plan, member selection and recalculated card ranking",
+      "useStartSeconds": 4,
+      "notes": "Real Wheelchair quick-add changes venue card scores. Later portion shows vetting pipeline.",
+      "actualDuration": 19.96
+    },
+    {
+      "file": "02-pipeline.mp4",
+      "section": "evidence pipeline",
+      "useStartSeconds": 0,
+      "notes": "Actual anonymous-needs pipeline. Cloud vet did not reach a completed result dashboard during capture; do not portray as completed evidence result.",
+      "actualDuration": 12.0
+    },
+    {
+      "file": "03-review-form.webm",
+      "alternate": "03-review-form.mp4",
+      "section": "community review",
+      "useStartSeconds": 0,
+      "duration": 14,
+      "notes": "Actual Jewel Changi Airport review composer: voice, photo, video and aspect checklist. No review submitted. Right-side sheet occupies roughly x928\u20131600 on full1600\u00d71000 frame.",
+      "actualDuration": 14.0
+    }
+  ],
+  "limitations": [
+    "Live cloud vet did not yield a completed evidence dashboard during capture; pipeline footage only.",
+    "Travel setting/date controls did not visibly open in attempted captures; unsuccessful04captures excluded from manifest.",
+    "Review composer was opened without submitting a fabricated visitor observation."
+  ]
+}

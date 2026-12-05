@@ -1,0 +1,111 @@
+
+◆  Rendering composition → /Users/shananth/Documents/inclusive/brag-output/logo-master-v2.mp4
+   30fps · high · 2 workers
+   GPU: browser GPU (auto-detect)
+
+Checking browser...
+Browser: cache
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+@hf-progress {"code":"compile","pct":5}
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+@hf-progress {"code":"extract_video","pct":10}
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+@hf-progress {"code":"process_audio","pct":20}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Checking browser GPU
+@hf-progress {"code":"start_browsers","pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] streaming-encode gate {"renderJobId":"03c798c0-51f7-4e3d-8bbe-d7acd6dcb5d3","enabled":false,"reason":"multi_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":2,"durationSeconds":10,"maxDurationSeconds":240}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (0/2 ready)
+@hf-progress {"code":"start_browsers","done":0,"total":2,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (1/2 ready)
+@hf-progress {"code":"start_browsers","done":1,"total":2,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 1/300 (2 workers)
+@hf-progress {"code":"capture","done":1,"total":300,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 10/300 (2 workers)
+@hf-progress {"code":"capture","done":10,"total":300,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 13/300 (2 workers)
+@hf-progress {"code":"capture","done":13,"total":300,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 16/300 (2 workers)
+@hf-progress {"code":"capture","done":16,"total":300,"pct":27}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 20/300 (2 workers)
+@hf-progress {"code":"capture","done":20,"total":300,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 24/300 (2 workers)
+@hf-progress {"code":"capture","done":24,"total":300,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 28/300 (2 workers)
+@hf-progress {"code":"capture","done":28,"total":300,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 42/300 (2 workers)
+@hf-progress {"code":"capture","done":42,"total":300,"pct":31}
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 52/300 (2 workers)
+@hf-progress {"code":"capture","done":52,"total":300,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 62/300 (2 workers)
+@hf-progress {"code":"capture","done":62,"total":300,"pct":34}
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 78/300 (2 workers)
+@hf-progress {"code":"capture","done":78,"total":300,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 90/300 (2 workers)
+@hf-progress {"code":"capture","done":90,"total":300,"pct":39}
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 100/300 (2 workers)
+@hf-progress {"code":"capture","done":100,"total":300,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 108/300 (2 workers)
+@hf-progress {"code":"capture","done":108,"total":300,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 118/300 (2 workers)
+@hf-progress {"code":"capture","done":118,"total":300,"pct":43}
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 132/300 (2 workers)
+@hf-progress {"code":"capture","done":132,"total":300,"pct":45}
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 144/300 (2 workers)
+@hf-progress {"code":"capture","done":144,"total":300,"pct":47}
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 162/300 (2 workers)
+@hf-progress {"code":"capture","done":162,"total":300,"pct":49}
+[static-dedup] reused 48/150 frame(s) (32%), est. ~2400ms saved (avg 50ms/frame)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 212/300 (2 workers)
+@hf-progress {"code":"capture","done":212,"total":300,"pct":57}
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 218/300 (2 workers)
+@hf-progress {"code":"capture","done":218,"total":300,"pct":58}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 227/300 (2 workers)
+@hf-progress {"code":"capture","done":227,"total":300,"pct":59}
+  ███████████████░░░░░░░░░░  60%  Capturing frame 234/300 (2 workers)
+@hf-progress {"code":"capture","done":234,"total":300,"pct":60}
+  ███████████████░░░░░░░░░░  61%  Capturing frame 242/300 (2 workers)
+@hf-progress {"code":"capture","done":242,"total":300,"pct":61}
+  ███████████████░░░░░░░░░░  63%  Capturing frame 250/300 (2 workers)
+@hf-progress {"code":"capture","done":250,"total":300,"pct":63}
+  ████████████████░░░░░░░░░  64%  Capturing frame 259/300 (2 workers)
+@hf-progress {"code":"capture","done":259,"total":300,"pct":64}
+  █████████████████░░░░░░░░  70%  Capturing frame 300/300 (2 workers)
+@hf-progress {"code":"capture","done":300,"total":300,"pct":70}
+[static-dedup] reused 45/150 frame(s) (30%), est. ~2115ms saved (avg 47ms/frame)
+  ██████████████████░░░░░░░  75%  Encoding video
+@hf-progress {"code":"encode","done":0,"total":300,"pct":75}
+  ████████████████████░░░░░  81%  Encoding frame 119/300
+@hf-progress {"code":"encode","done":119,"total":300,"pct":81}
+  ████████████████████░░░░░  82%  Encoding frame 131/300
+@hf-progress {"code":"encode","done":131,"total":300,"pct":82}
+  ████████████████████░░░░░  83%  Encoding frame 150/300
+@hf-progress {"code":"encode","done":150,"total":300,"pct":83}
+  █████████████████████░░░░  84%  Encoding frame 171/300
+@hf-progress {"code":"encode","done":171,"total":300,"pct":84}
+  █████████████████████░░░░  85%  Encoding frame 192/300
+@hf-progress {"code":"encode","done":192,"total":300,"pct":85}
+  █████████████████████░░░░  86%  Encoding frame 212/300
+@hf-progress {"code":"encode","done":212,"total":300,"pct":86}
+  █████████████████████░░░░  87%  Encoding frame 235/300
+@hf-progress {"code":"encode","done":235,"total":300,"pct":87}
+  ██████████████████████░░░  88%  Encoding frame 261/300
+@hf-progress {"code":"encode","done":261,"total":300,"pct":88}
+  ██████████████████████░░░  89%  Encoding frame 285/300
+@hf-progress {"code":"encode","done":285,"total":300,"pct":89}
+  ██████████████████████░░░  90%  Encoding frame 300/300
+@hf-progress {"code":"encode","done":300,"total":300,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":10,"pct":90}
+  ████████████████████████░  99%  Assembling final video
+@hf-progress {"code":"assemble","done":10,"total":10,"pct":99}
+  █████████████████████████  100%  Render complete
+
+◇  /Users/shananth/Documents/inclusive/brag-output/logo-master-v2.mp4
+   6.4 MB · 10.0s video · rendered in 20.2s
+   screenshot capture · hardware gpu · compile 0.5s · extract 0.4s · audio 9.0s · probe 0.0s · setup 0.7s · capture 15.2s · encode 2.5s · assemble 0.6s
+   Keep editing by chatting with Framey in the HyperFrames desktop app → https://hyperframes.studio/studio/download?src=cli
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[246,241,229]}}

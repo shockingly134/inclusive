@@ -1,0 +1,2 @@
+import {chromium} from '/Users/shananth/lemo-opuscar/node_modules/playwright-core/index.mjs';
+const b=await chromium.launch({headless:true});const p=await b.newPage({viewport:{width:1600,height:1000}});await p.goto('http://localhost:3000',{waitUntil:'networkidle'});await p.screenshot({path:'/Users/shananth/Documents/inclusive/inclusiwe-howitworks/documentary-demo/initial.png'});console.log((await p.locator('body').innerText()).slice(0,18000));await b.close();

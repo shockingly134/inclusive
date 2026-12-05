@@ -1,0 +1,19 @@
+/* InclusiWE brand tokens. Logo colours are sampled from the approved mark and
+   kept to five; the wordmark is Atkinson Hyperlegible Next (OFL). */
+:root {
+  --iw-paper: #F6F1E5;      /* ground */
+  --iw-ink: #0B4233;        /* wordmark, tagline, deep inner squares */
+  --iw-forest: #074C37;     /* mark blocks */
+  --iw-teal: #126F76;       /* mark blocks, "WE" */
+  --iw-saffron: #DA8C26;    /* one inner square, the dot on the i */
+  --iw-teal-light: #8CCBCD; /* "WE" on dark grounds */
+  --iw-rule: #0B4233;       /* lockup rule on paper (ink); light teal on dark */
+
+  --iw-font-brand: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --iw-wordmark-weight: 800;
+  --iw-tagline-weight: 500;
+
+  /* Logo geometry, in units of a 300-unit mark */
+  --iw-mark-corner: 0.1733;   /* 52 / 300 */
+  --iw-clear-space: 0.245;    /* one inner square (73.5 / 300) on every side */
+}

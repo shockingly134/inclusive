@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1920,height=1080"><script src="assets/gsap.min.js"></script><style>
+@font-face{font-family:Sans;src:url('assets/fonts/Sans.ttf')}@font-face{font-family:Hand;src:url('assets/fonts/patrickhand_PatrickHand-Regular.ttf')}
+*{box-sizing:border-box}html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#f6f1e5}#root{position:relative;width:1920px;height:1080px;overflow:hidden;color:#0b4233;font-family:Sans,sans-serif}.clip{position:absolute;inset:0;width:1920px;height:1080px}video{object-fit:cover}#logo{background:#f6f1e5;object-fit:contain;padding:0 430px 45px;}.caption{display:flex;justify-content:center;align-items:flex-end;padding:0 130px 58px;pointer-events:none;z-index:20}.caption span{max-width:1600px;background:#fffdf5;color:#0b4233;font-size:43px;font-weight:650;line-height:1.3;padding:11px 25px;border-radius:9px;box-shadow:0 2px 10px #0b423312}.family-caption span{font-family:Hand,sans-serif;font-size:52px;font-weight:400}.closing span{font-size:47px}.paper-wipe{background:#f6f1e5;z-index:30;top:1080px;height:1160px}
+</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="20" data-width="1920" data-height="1080">
+<video id="proof" class="clip" src="assets/proof.mp4" data-start="0" data-duration="9" data-track-index="0" muted playsinline></video>
+<video id="family" class="clip" src="assets/family.mp4" data-start="9" data-duration="7" data-track-index="0" muted playsinline></video>
+<img id="logo" class="clip" data-start="16" data-duration="4" data-track-index="0" src="assets/inclusiwe-lockup.svg" alt="InclusiWE">
+<div id="c1" class="clip caption" data-start="0.45" data-duration="1.85" data-track-index="2"><span>We tested privacy failures,</span></div>
+<div id="c2" class="clip caption" data-start="2.45" data-duration="2.35" data-track-index="2"><span>unsupported quotes and missing evidence.</span></div>
+<div id="c3" class="clip caption" data-start="5.07" data-duration="2.1" data-track-index="2"><span>All 67 tests passed.</span></div>
+<div id="c4" class="clip caption family-caption" data-start="9.3" data-duration="2.5" data-track-index="2"><span>Ah Ma, come. Everyone’s here!</span></div>
+<div id="c5" class="clip caption family-caption closing" data-start="14.7" data-duration="2.5" data-track-index="2"><span>Join us in creating memories for everyone!</span></div>
+<div id="c6" class="clip caption closing" data-start="17.3" data-duration="2.5" data-track-index="2"><span>InclusiWE!</span></div>
+<div id="wipe" class="clip paper-wipe" data-start="8.7" data-duration="0.6" data-track-index="3"></div>
+<audio id="mix" src="assets/mix.wav" data-start="0" data-duration="20" data-volume="1" data-track-index="4"></audio>
+</div><script>const tl=gsap.timeline({paused:true});tl.fromTo('#wipe',{y:0},{y:-2240,duration:.6,ease:'none'},8.7);window.__timelines=window.__timelines||{};window.__timelines.main=tl;</script></body></html>

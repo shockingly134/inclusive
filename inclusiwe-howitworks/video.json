@@ -1,0 +1,34 @@
+{
+  "title": "InclusiWE: how it works",
+  "theme": "inclusiwe-look.json",
+  "size": "16:9",
+  "voice": "af_heart",
+  "music": true,
+  "captions": true,
+  "watermark": false,
+  "targetSeconds": 143,
+  "defaults": "0.6",
+  "brand": {
+    "accent": "#126F76",
+    "background": "#F6F1E5",
+    "ink": "#0B4233",
+    "font": "Atkinson Hyperlegible Next",
+    "headline": "Atkinson Hyperlegible Next",
+    "logo": "assets/inclusiwe-lockup.svg"
+  },
+  "fonts": [
+    {
+      "family": "Atkinson Hyperlegible Next",
+      "src": "assets/fonts/AtkinsonHyperlegibleNext.ttf",
+      "weight": "200 800"
+    }
+  ],
+  "heard": {
+    "Routes": [
+      "Route"
+    ],
+    "Unknowns": [
+      "Unknown"
+    ]
+  }
+}

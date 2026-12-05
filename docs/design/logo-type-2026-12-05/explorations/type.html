@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>InclusiWE type directions</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700;800&family=Lexend:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..800,0..100,0..1&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Young+Serif&family=Instrument+Sans:wght@400;500&display=block">
+<style>
+  body{margin:0;background:#F6F1E5;color:#0B4233;font:15px/1.5 "Instrument Sans",system-ui,sans-serif;padding:24px}
+  .grid{display:grid;grid-template-columns:1fr;gap:16px;max-width:980px}
+  figure{margin:0;background:#FBF8F1;border:1px solid rgba(11,66,51,.10);border-radius:16px;padding:32px 40px 20px}
+  figure svg{display:block;width:100%;height:auto}
+  figcaption{margin-top:16px;color:#3E5A50}
+  figcaption b{color:#0B4233;font-weight:500;margin-right:6px}
+  .ref img{display:block;width:100%;border-radius:8px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <path id="q" d="M0 52A52 52 0 0 1 52 0H143.5V75A35 35 0 0 1 133.25 99.75L99.75 133.25A35 35 0 0 1 75 143.5H0Z"/>
+  <path id="i" d="M70 70H143.5V75A35 35 0 0 1 133.25 99.75L99.75 133.25A35 35 0 0 1 75 143.5H70Z"/>
+  <symbol id="mark" viewBox="0 0 300 300">
+    <use href="#q" fill="#126F76"/><use href="#i" fill="#0B4233"/>
+    <g transform="translate(300 0) scale(-1 1)"><use href="#q" fill="#074C37"/><use href="#i" fill="#126F76"/></g>
+    <g transform="translate(0 300) scale(1 -1)"><use href="#q" fill="#074C37"/><use href="#i" fill="#DA8C26"/></g>
+    <g transform="translate(300 300) scale(-1 -1)"><use href="#q" fill="#126F76"/><use href="#i" fill="#0B4233"/></g>
+  </symbol></defs></svg>
+<div class="grid" id="grid">
+  <figure class="ref"><img src="_ref/original.png" alt="Original"><figcaption><b>Original</b>Serif and sans mixed inside one word</figcaption></figure>
+</div>
+<script>
+const DIRS = [
+  {id:'A', name:'Atkinson Hyperlegible Next', note:'Drawn with the Braille Institute for low-vision readers', fam:'"Atkinson Hyperlegible Next"', w:800, tfam:'"Atkinson Hyperlegible Next"', tw:500, track:-0.01},
+  {id:'B', name:'Lexend', note:'Drawn to cut visual stress and help reading fluency', fam:'Lexend', w:600, tfam:'Lexend', tw:400, track:-0.02},
+  {id:'C', name:'Fraunces, soft', note:'Keeps the serif you picked, with soft rounded serifs', fam:'Fraunces', w:700, vars:'"SOFT" 100, "WONK" 0, "opsz" 144', tfam:'Fraunces', tw:500, tvars:'"SOFT" 100, "WONK" 0, "opsz" 24', track:-0.015},
+  {id:'D', name:'Bricolage Grotesque', note:'Ink traps cut into the joins, like the cuts in the mark', fam:'"Bricolage Grotesque"', w:700, vars:'"opsz" 96, "wdth" 100', tfam:'"Bricolage Grotesque"', tw:500, tvars:'"opsz" 18', track:-0.02},
+  {id:'E', name:'Young Serif with Instrument Sans', note:'The heavy serif from the original, drawn properly', fam:'"Young Serif"', w:400, tfam:'"Instrument Sans"', tw:500, track:-0.01},
+];
+const CAP_TOP = 70, CAP = 92, TAG_BASE = 230, X0 = 356;
+const cv = document.createElement('canvas').getContext('2d');
+const capRatio = (font, ch) => { cv.font = font; return cv.measureText(ch).actualBoundingBoxAscent / 100; };
+(async () => {
+  const only = location.hash.slice(1).split(',').filter(Boolean);
+  if (only.length) document.querySelector('.ref').remove();
+  for (const d of DIRS.filter(d => !only.length || only.includes(d.id))) {
+    await document.fonts.load(`${d.w} 100px ${d.fam}`); await document.fonts.load(`${d.tw} 100px ${d.tfam}`);
+    const size = CAP / capRatio(`${d.w} 100px ${d.fam}`, 'H');
+    const tcapR = capRatio(`${d.tw} 100px ${d.tfam}`, 'E');
+    const fig = document.createElement('figure');
+    fig.innerHTML = `<svg viewBox="0 0 1000 300"><use href="#mark" width="300" height="300"/>
+      <text class="w" x="${X0}" y="${CAP_TOP + CAP}" font-family='${d.fam}' font-weight="${d.w}" font-size="${size}" letter-spacing="${d.track*size}" fill="#0B4233" style='font-variation-settings:${d.vars||'normal'}'>Inclusi<tspan fill="#126F76">WE</tspan></text>
+      <line x1="${X0}" stroke="#0B4233" stroke-opacity=".3" stroke-width="2"/>
+      <text class="t" x="${X0}" y="${TAG_BASE}" font-family='${d.tfam}' font-weight="${d.tw}" font-size="100" fill="#0B4233" style='font-variation-settings:${d.tvars||'normal'}'>Everyone deserves memories</text></svg>
+      <figcaption><b>${d.id}. ${d.name}</b>${d.note}</figcaption>`;
+    document.getElementById('grid').appendChild(fig);
+    const svg = fig.querySelector('svg'), w = svg.querySelector('.w'), t = svg.querySelector('.t'), l = svg.querySelector('line');
+    const W = w.getBBox().width - d.track*size; const tW = t.getBBox().width;
+    const tsize = 100 * W / tW; t.setAttribute('font-size', tsize);
+    const ry = (CAP_TOP + CAP + TAG_BASE - tsize * tcapR) / 2;
+    l.setAttribute('x2', X0 + W); l.setAttribute('y1', ry); l.setAttribute('y2', ry);
+    svg.setAttribute('viewBox', `0 0 ${X0 + W + 4} 300`);
+  }
+  document.body.dataset.ready = '1';
+})();
+</script>
+</body></html>

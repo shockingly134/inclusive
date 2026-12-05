@@ -1,0 +1,25 @@
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "nb_frames": "600"
+        },
+        {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "nb_frames": "939"
+        }
+    ],
+    "format": {
+        "duration": "20.000000"
+    }
+}

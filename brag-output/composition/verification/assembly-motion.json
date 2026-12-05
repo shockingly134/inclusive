@@ -1,0 +1,77 @@
+{
+  "project": "composition",
+  "runtime": "all",
+  "compositions": [
+    {
+      "composition": "index.html",
+      "source": "index.html",
+      "tweens": [
+        {
+          "id": "#assembly-set-0",
+          "target": "#assembly",
+          "method": "set",
+          "start": 0,
+          "duration": 0,
+          "end": 0,
+          "totalDuration": 0,
+          "position": 0,
+          "unresolved": [],
+          "keyframeBasis": "tween-endpoints",
+          "shape": "flat",
+          "keyframes": [
+            {
+              "pct": 100,
+              "time": 0,
+              "properties": {
+                "transformOrigin": "0% 0%"
+              }
+            }
+          ],
+          "path": null
+        },
+        {
+          "id": "#assembly-to-4600",
+          "target": "#assembly",
+          "method": "to",
+          "start": 4.6,
+          "duration": 1.18,
+          "end": 5.78,
+          "totalDuration": 1.18,
+          "position": 4.6,
+          "ease": "power3.inOut",
+          "unresolved": [
+            "endpointProperties"
+          ],
+          "keyframeBasis": "tween-endpoints",
+          "shape": "flat",
+          "keyframes": [
+            {
+              "pct": 0,
+              "time": 4.6,
+              "properties": {}
+            },
+            {
+              "pct": 100,
+              "time": 5.78,
+              "properties": {
+                "x": -330,
+                "y": 120,
+                "scale": 0.6060606060606061
+              }
+            }
+          ],
+          "path": null
+        }
+      ],
+      "traces": [],
+      "cssKeyframes": [],
+      "anime": []
+    }
+  ],
+  "_meta": {
+    "version": "0.10.15",
+    "latestVersion": "0.10.15",
+    "updateAvailable": false,
+    "checkedAt": "2026-12-05T05:43:24.449Z"
+  }
+}

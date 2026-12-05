@@ -1,0 +1,13 @@
+{
+  "extends": "studio",
+  "name": "inclusiwe",
+  "bg": "#F6F1E5",
+  "ink": "#0B4233",
+  "accent": "teal",
+  "colors": { "teal": "#126F76", "green": "#074C37", "orange": "#DA8C26" },
+  "fonts": {
+    "display": { "family": "Atkinson Hyperlegible Next", "weight": 700 },
+    "body": { "family": "Atkinson Hyperlegible Next", "weight": 500 }
+  },
+  "caption": { "bg": "rgba(11,66,51,0.92)", "fg": "#F6F1E5", "active": "#F2B65E" }
+}

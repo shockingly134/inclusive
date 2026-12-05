@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "historyId": "95176a20-9b6f-43ba-8af0-bdf4b8c941c7",
+  "currentRevision": "425ea916-b2d1-44c4-b253-687055339af7",
+  "pendingChanges": false,
+  "files": {
+    "build-captions.mjs": {
+      "hash": "eaa8ce25c67fd57f0a87748a844687fdb701ab897712ffd8c4e2b0428787e38d",
+      "content": "/Users/shananth/.cache/hyperframes/history/95176a20-9b6f-43ba-8af0-bdf4b8c941c7/blobs/ea/eaa8ce25c67fd57f0a87748a844687fdb701ab897712ffd8c4e2b0428787e38d"
+    },
+    "fonts/patrickhand_PatrickHand-Regular.ttf": {
+      "hash": "0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc",
+      "content": "/Users/shananth/.cache/hyperframes/history/95176a20-9b6f-43ba-8af0-bdf4b8c941c7/blobs/0f/0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc"
+    },
+    "index.html": {
+      "hash": "e51c488b89d0e2ddd0093d53447126f5e966a71a08cf5d334ef46e1aced140ca",
+      "content": "/Users/shananth/.cache/hyperframes/history/95176a20-9b6f-43ba-8af0-bdf4b8c941c7/blobs/e5/e51c488b89d0e2ddd0093d53447126f5e966a71a08cf5d334ef46e1aced140ca"
+    },
+    "film.mp4": {
+      "hash": "f9985d92fb36fbf73b0d399f2975e32b1478a9ec3bf0c3fa374bef1db9661acd",
+      "content": "/Users/shananth/.cache/hyperframes/history/95176a20-9b6f-43ba-8af0-bdf4b8c941c7/blobs/f9/f9985d92fb36fbf73b0d399f2975e32b1478a9ec3bf0c3fa374bef1db9661acd"
+    }
+  },
+  "revisions": {
+    "425ea916-b2d1-44c4-b253-687055339af7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796450251310,
+      "endedAt": 1796450251315,
+      "files": {
+        "film.mp4": {
+          "before": "/Users/shananth/.cache/hyperframes/history/95176a20-9b6f-43ba-8af0-bdf4b8c941c7/blobs/4b/4b3d20b02ffd04e282103a4e37fee9706865493f58d086da52e6b260fd464284",
+          "after": "/Users/shananth/.cache/hyperframes/history/95176a20-9b6f-43ba-8af0-bdf4b8c941c7/blobs/f9/f9985d92fb36fbf73b0d399f2975e32b1478a9ec3bf0c3fa374bef1db9661acd"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "425ea916-b2d1-44c4-b253-687055339af7",
+      "id": "56363e8e-75c8-414e-97dc-aff1ecbe7da3"
+    },
+    "revisions": {
+      "425ea916-b2d1-44c4-b253-687055339af7": [
+        {
+          "id": "56363e8e-75c8-414e-97dc-aff1ecbe7da3",
+          "scope": "project",
+          "report": "/Users/shananth/Documents/inclusive/inclusiwe-opening/captions/.hyperframes/artifacts/checks/56363e8e-75c8-414e-97dc-aff1ecbe7da3.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796450276418,
+          "contentHash": "5e5938779306629608c370d9c092a1838b29b931cc4682c2e4c5c8b1ca4cbbeb",
+          "revision": "425ea916-b2d1-44c4-b253-687055339af7",
+          "inputFingerprint": "030fb47416e477d2c4a097ab0d9bc8cc1c34a043e0c7d14ed7dfd1974d699601",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "7a625d7f-13d0-40fe-a128-c1145006f075",
+        "scope": "project",
+        "report": "/Users/shananth/Documents/inclusive/inclusiwe-opening/captions/.hyperframes/artifacts/checks/7a625d7f-13d0-40fe-a128-c1145006f075.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796449433433,
+        "contentHash": "5e5938779306629608c370d9c092a1838b29b931cc4682c2e4c5c8b1ca4cbbeb",
+        "revision": null,
+        "inputFingerprint": "58ab42a1ace3e2f995231a6ee66d43fd389156975fcf9a47eb7989e26ef9e177",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8f37537d-8132-404b-a2c9-a2104daff658",
+      "completedAt": 1796450407498,
+      "output": "/Users/shananth/Documents/inclusive/inclusiwe-opening/out/captioned.mp4",
+      "status": "completed",
+      "revision": "425ea916-b2d1-44c4-b253-687055339af7"
+    },
+    "retainedRevisions": [
+      "425ea916-b2d1-44c4-b253-687055339af7"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
